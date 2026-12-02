@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "Printerrenta/PSI-BE",
-  "sourceCommit": "f78a168fd50bdf30d1d0f8518b6fc0cc437dda7f",
+  "sourceCommit": "00f5a75c06936fa80f4649320bd30b2a061c22ae",
   "sourceBranch": "main",
   "history": "Independent public snapshots; no private Git history",
   "files": [
@@ -55,7 +55,7 @@
     },
     {
       "path": "docs/accounting-api.md",
-      "sha256": "90779615352f9eba3566258163cedcecc1af822ddd0330987948865ab1459223"
+      "sha256": "0b48cba0591cc57d989215b0c5c274a86f4b83f9b5e14f45d4a9b07c4819c497"
     },
     {
       "path": "docs/architecture-decisions.md",
@@ -63,7 +63,7 @@
     },
     {
       "path": "docs/metering-billing-requirements.md",
-      "sha256": "6f57f6632ac2187799a2dc5271d41d5ad54767a2f8ea8b3bb55027223e40a5ed"
+      "sha256": "b63956d0e6e77461495cbc60ab02c711179cacc7e9ba8a1e5fe2acfe40213b69"
     },
     {
       "path": "mvnw",
@@ -204,6 +204,7 @@
     "deploy/init-pubsub.sh",
     "deploy/migration-port.yaml",
     "deploy/postgres-init.sql",
+    "docs/accounting-api.md",
     "docs/architecture-decisions.md",
     "docs/metering-billing-requirements.md",
     "mvnw",

@@ -1,5 +1,7 @@
 # Skaitiklių, mokesčių ir mokėjimų reikalavimai
 
+Šis dokumentas fiksuoja 2026 m. spalio pradinę specifikaciją. Dabartinė mėnesinių sąskaitų, rodmenų ir korekcijų tvarka aprašyta [Accounting API](accounting-api.md#statements-corrections-and-payments).
+
 ## Būsena ir tikslas
 
 2026-10-22 naudotojo atsakymais patvirtintos taisyklės. Pagal šią specifikaciją realizacija sujungta į main ir 2026-10-22 įdiegta privačioje GCP dev aplinkoje. API, servisų atsakomybės ir testų įrodymai aprašyti [accounting-api.md](accounting-api.md). Mokėjimai registruojami darbuotojo rankiniu būdu, automatiškai dengia seniausias skolas; nepanaudota suma yra avansas. Terminas dienomis nustatomas kiekvienoje sutartyje.
