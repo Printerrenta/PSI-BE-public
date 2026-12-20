@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "Printerrenta/PSI-BE",
-  "sourceCommit": "00f5a75c06936fa80f4649320bd30b2a061c22ae",
+  "sourceCommit": "b8287ce98d559f8490d464e0054bbb4db72d8e9d",
   "sourceBranch": "main",
   "history": "Independent public snapshots; no private Git history",
   "files": [
@@ -159,7 +159,7 @@
     },
     {
       "path": "scripts/clone-services.mjs",
-      "sha256": "2e235fa66ec7cc2d07986159f3850df4d65f4fd3d8a1ab8bd69334109636a718"
+      "sha256": "5bfe437ff9c7476e7807bb27300b6aa698a92a5c3d55d72cd489077dd7cfed85"
     },
     {
       "path": "scripts/lib/service-databases.mjs",
@@ -191,7 +191,7 @@
     },
     {
       "path": "services.json",
-      "sha256": "55e8e2399a50c3f1e8391796418d1f1cfac352b6ae2a9476e9455de3c474d108"
+      "sha256": "7d8c9b760628646a643a77cef412d0ccad6d669ab008eaebdea2a3822f66e0e2"
     }
   ],
   "byteIdenticalSourceFiles": [

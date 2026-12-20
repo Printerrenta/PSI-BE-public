@@ -1,37 +1,37 @@
 {
   "api-gateway": {
     "repository": "https://github.com/Printerrenta/psi-api-gateway-public.git",
-    "commit": "e7528aaf3f4843ba0df3f779408bc66465ddc51f",
+    "commit": "8747e56ad7b8e266945e111205a1ff13261ad447",
     "directory": "../psi-api-gateway"
   },
   "identity-service": {
     "repository": "https://github.com/Printerrenta/psi-identity-service-public.git",
-    "commit": "72ab738284abe449ef4fd1f4bd9ffbe3bd3f4531",
+    "commit": "9549387578ec7455b0e1d8c246cdb5a7f2d0eb5a",
     "directory": "../psi-identity-service"
   },
   "rental-service": {
     "repository": "https://github.com/Printerrenta/psi-rental-service-public.git",
-    "commit": "8c7876b5a1c64cce2ce5f84a8dba7adde0a27e62",
+    "commit": "66f33f5cee54bd1a5bd41c619f4900d4a41805c1",
     "directory": "../psi-rental-service"
   },
   "document-service": {
     "repository": "https://github.com/Printerrenta/psi-document-service-public.git",
-    "commit": "acb989aeef49a360666fd5e594e6c3e302722efc",
+    "commit": "07543694e85fed523724ba5965a251656dffbaab",
     "directory": "../psi-document-service"
   },
   "notification-service": {
     "repository": "https://github.com/Printerrenta/psi-notification-service-public.git",
-    "commit": "df16295beac825500892187a2766ea189f6d13e7",
+    "commit": "0f1e3253d56e873cc82fd52ca86ad9be0dcfa220",
     "directory": "../psi-notification-service"
   },
   "metering-service": {
     "repository": "https://github.com/Printerrenta/psi-metering-service-public.git",
-    "commit": "cf57793c86fe459e0e1e3071d371241d38fe020f",
+    "commit": "4f5a381a3d4601395fb39e9443ab6e5d4ca982cb",
     "directory": "../psi-metering-service"
   },
   "billing-service": {
     "repository": "https://github.com/Printerrenta/psi-billing-service-public.git",
-    "commit": "d1d1ff0d454c17f21d83bf7ad7898692440c861f",
+    "commit": "1ec81d51334ec6a4701f48a12bb2126929a5606f",
     "directory": "../psi-billing-service"
   }
 }
